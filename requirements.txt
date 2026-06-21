@@ -1,0 +1,8 @@
+flask
+crewai
+crewai-tools
+openai
+langchain
+langchain-openai
+python-dotenv
+sqlalchemy
